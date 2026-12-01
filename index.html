@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConsoleCrate PS5 Rentals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light;--blue:#1434ff;--deep:#0a1a9e;--kraft:#e7c38d;--kraft2:#c99a5b;--hot:#ff2e63;--ink:#0b0d1f;--paper:#ffffff;--mist:#eef1ff;--line:#d6dbf5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.st{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;letter-spacing:.01em;line-height:1.02}
+h1,h2,h3{margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px)}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+nav{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:26px}
+.logo b{color:var(--kraft)}
+.links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.links a:hover,.links a:focus-visible{background:#ffffff1f}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 16px Inter,sans-serif}
+.btn.hot{background:var(--hot);color:#fff}
+.btn.hot:hover{background:#e0174d}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb3}
+.btn.ghost:hover{background:#ffffff1a}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--kraft);outline-offset:2px}
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(52px,8vw,104px)}
+.hero h1 span{display:block;color:var(--kraft)}
+.lede{font-size:18px;max-width:34em;margin-top:18px;color:#e6eaff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.facts li{background:#ffffff1f;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.crate{width:100%;height:auto;display:block}
+.ticker{background:var(--ink);color:var(--kraft);overflow:hidden;white-space:nowrap;font-size:26px;padding:12px 0}
+.ticker div{display:inline-block;animation:run 38s linear infinite;padding-left:100%}
+.ticker span{margin:0 26px}
+@keyframes run{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none;padding-left:16px}html{scroll-behavior:auto}}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.head p{max-width:30em;color:#40466b}
+.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.game{border-radius:18px;padding:20px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:190px;position:relative;overflow:hidden}
+.game .tag{align-self:flex-start;background:#00000040;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}
+.game .nm{font-size:clamp(30px,3.4vw,40px);margin-top:26px}
+.game small{display:block;font-size:14px;opacity:.9;margin-top:6px}
+.game.wide{grid-column:span 2;min-height:150px}
+.game.big{grid-column:span 2;grid-row:span 2;min-height:394px}
+.game.big .nm{font-size:clamp(56px,8vw,112px)}
+.game::after{content:"";position:absolute;right:-30px;bottom:-30px;width:140px;height:140px;border:16px solid #ffffff22;border-radius:50%}
+.more{margin-top:14px;background:var(--mist);border-radius:14px;padding:14px 18px;color:#2b3160}
+.kraft{background:var(--kraft);color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{background:#fff;border-radius:18px;padding:22px;border:2px solid var(--ink)}
+.step svg{width:56px;height:56px;margin-bottom:12px}
+.step p{margin-top:8px;color:#363a55}
+.inc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:var(--mist)}
+.list li b{display:block}
+.tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px;margin-top:1px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.plan{border:2px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.plan.pop{border-color:var(--blue);background:var(--mist)}
+.plan .nm{font-size:40px}
+.plan ul{margin:0;padding-left:18px;color:#363a55}
+.plan .rate{font-weight:700;color:var(--blue)}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.who div{background:#ffffff26;border-radius:14px;padding:16px}
+.dark{background:var(--deep);color:#fff}
+.dark .head p{color:#cfd6ff}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:84px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:center;font-weight:500}
+.chk input{width:22px;height:22px;flex:none}
+.note{font-size:14px;color:#5a5f80}
+.contact{display:grid;gap:12px;margin-top:22px}
+.contact div{background:#ffffff1a;border-radius:14px;padding:14px 16px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;cursor:pointer;font-size:17px;min-height:28px}
+details p{margin-top:8px;color:#363a55}
+footer{background:var(--ink);color:#c9cde6;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:24px}
+footer a{color:#fff}
+footer .st{color:#fff;font-size:30px}
+.view{display:none}
+.view.on{display:block}
+.doc{max-width:860px;margin:0 auto}
+.doc h1{font-size:clamp(40px,6vw,64px)}
+.doc h2{font-size:28px;margin-top:34px;font-family:Inter,sans-serif;font-weight:800}
+.doc p,.doc li{color:#2c3050;font-size:16px}
+.doc p{margin-top:10px}
+.doc ol,.doc ul{padding-left:22px}
+.doc li{margin-top:6px}
+.callout{background:var(--mist);border-left:6px solid var(--blue);border-radius:10px;padding:14px 18px;margin-top:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.tabs a{padding:10px 16px;border-radius:999px;background:var(--mist);text-decoration:none;font-weight:700}
+.tabs a.on{background:var(--ink);color:#fff}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:12px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{background:var(--mist)}
+.sig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.sig div{border-top:2px solid var(--ink);padding-top:8px;font-weight:600}
+.copied{font-size:14px;color:var(--blue);font-weight:700;margin-left:10px}
+@media (max-width:900px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.who{grid-template-columns:repeat(2,minmax(0,1fr))}.plans{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.hero .wrap,.inc,.book{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;max-width:520px;margin:0 auto;width:100%}.hero .txt{order:0}footer .wrap{grid-template-columns:minmax(0,1fr)}.links{margin-left:0;width:100%}}
+@media (max-width:520px){.games{grid-template-columns:minmax(0,1fr)}.game.big{grid-column:auto;grid-row:auto;min-height:260px}.game.wide{grid-column:auto}.steps,.who,.row2,.sig{grid-template-columns:minmax(0,1fr)}.links a{padding:8px 9px;font-size:14px}}
+@media print{nav,footer,.tabs,.noprint{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo st" href="#home" aria-label="ConsoleCrate home">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="2" y="6" width="32" height="26" rx="4" fill="#e7c38d"/><path d="M2 14h32M12 6v26M24 6v26" stroke="#c99a5b" stroke-width="2.5"/><circle cx="18" cy="21" r="5" fill="#1434ff"/></svg>
+Console<b>Crate</b></a>
+<div class="links">
+<a href="#games">Games</a><a href="#how">How it works</a><a href="#plans">Plans</a><a href="#book">Book</a><a href="#terms">Terms</a>
+</div>
+</div></nav>
+<main id="v-home" class="view on">
+<section class="hero band" id="top"><div class="wrap">
+<div class="txt">
+<h1 class="st">GTA VI is out.<span>Your PS5 is on its way.</span></h1>
+<p class="lede">Rent a PlayStation 5 anywhere in Bhubaneswar for a day, a weekend or a week. We bring it to your door, set it up on your TV, hand you the controllers and collect it when you're done.</p>
+<div class="cta">
+<a class="btn hot" href="#book">Book your PS5</a>
+<a class="btn ghost" href="https://wa.me/919090011077?text=Hi%20ConsoleCrate%2C%20I%20want%20to%20rent%20a%20PS5" rel="noopener">WhatsApp us</a>
+</div>
+<ul class="facts"><li>📍 Available in Bhubaneswar</li><li>Door-to-door delivery</li><li>Free installation</li><li>2 controllers included</li><li>Extra controller on request</li></ul>
+</div>
+<div class="pic">
+<svg class="crate" viewBox="0 0 560 470" role="img" aria-label="An open wooden crate with a PS5 console and two controllers inside, with a door-to-door delivery tag">
+<defs>
+<linearGradient id="kr" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f0d09e"/><stop offset="1" stop-color="#d9ac6c"/></linearGradient>
+<linearGradient id="ps" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe4f4"/></linearGradient>
+<linearGradient id="glow" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5a74ff"/><stop offset="1" stop-color="#1434ff" stop-opacity="0"/></linearGradient>
+</defs>
+<ellipse cx="280" cy="446" rx="250" ry="20" fill="#0a1a9e" opacity=".55"/>
+<path d="M150 40 L280 10 L410 40 L380 210 L180 210Z" fill="url(#glow)" opacity=".7"/>
+
+<g transform="translate(205 70)">
+<path d="M18 8 Q8 120 22 236 L58 236 L58 20 Q40 6 18 8Z" fill="url(#ps)"/>
+<path d="M132 8 Q142 120 128 236 L92 236 L92 20 Q110 6 132 8Z" fill="url(#ps)"/>
+<rect x="56" y="14" width="38" height="222" rx="6" fill="#14162b"/>
+<rect x="70" y="30" width="10" height="190" rx="5" fill="#1434ff" opacity=".85"/>
+<path d="M18 8 Q8 120 22 236" stroke="#fff" stroke-width="3" fill="none"/>
+</g>
+
+<path d="M70 250 L490 250 L470 300 L90 300Z" fill="#b98647"/>
+
+<rect x="60" y="290" width="440" height="150" rx="10" fill="url(#kr)"/>
+<g stroke="#c99a5b" stroke-width="6"><path d="M60 340 H500"/><path d="M60 390 H500"/></g>
+<g fill="#a9773c"><circle cx="82" cy="312" r="5"/><circle cx="478" cy="312" r="5"/><circle cx="82" cy="418" r="5"/><circle cx="478" cy="418" r="5"/></g>
+<text x="280" y="378" text-anchor="middle" font-family="Big Shoulders Stencil Display, Impact, sans-serif" font-weight="900" font-size="54" fill="#0b0d1f" opacity=".86" textLength="380" lengthAdjust="spacingAndGlyphs">CONSOLECRATE</text>
+<text x="280" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="17" fill="#6b4a1f" textLength="330" lengthAdjust="spacingAndGlyphs">HANDLE WITH CARE · THIS SIDE UP</text>
+
+<path d="M470 286 L548 120 L560 128 L486 296Z" fill="#d9ac6c"/>
+
+<g transform="translate(92 214) rotate(-14)">
+<path d="M10 30 Q0 70 18 86 Q34 92 44 66 L96 66 Q106 92 122 86 Q140 70 130 30 Q120 8 96 12 L44 12 Q20 8 10 30Z" fill="#fff"/>
+<rect x="44" y="14" width="52" height="26" rx="8" fill="#14162b"/>
+<circle cx="46" cy="52" r="9" fill="#14162b"/><circle cx="94" cy="52" r="9" fill="#14162b"/>
+</g>
+<g transform="translate(340 222) rotate(12)">
+<path d="M10 30 Q0 70 18 86 Q34 92 44 66 L96 66 Q106 92 122 86 Q140 70 130 30 Q120 8 96 12 L44 12 Q20 8 10 30Z" fill="#fff"/>
+<rect x="44" y="14" width="52" height="26" rx="8" fill="#14162b"/>
+<circle cx="46" cy="52" r="9" fill="#14162b"/><circle cx="94" cy="52" r="9" fill="#14162b"/>
+</g>
+
+<g transform="translate(20 120) rotate(-8)">
+<path d="M80 170 Q60 120 70 60" stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+<rect x="0" y="0" width="150" height="66" rx="10" fill="#ff2e63"/>
+<circle cx="18" cy="33" r="6" fill="#1434ff"/>
+<text x="34" y="28" font-family="Inter, sans-serif" font-weight="800" font-size="15" fill="#fff">DOOR-TO-DOOR</text>
+<text x="34" y="48" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#fff">Delivered + installed</text>
+</g>
+</svg>
+</div>
+</div></section>
+<div class="ticker st" aria-hidden="true"><div><span>GTA VI</span><span>EA Sports FC 26</span><span>F1 25</span><span>GTA V</span><span>Fortnite</span><span>Bully</span><span>Door-to-door</span><span>Free setup</span><span>GTA VI</span><span>EA Sports FC 26</span><span>F1 25</span></div></div>
+<section class="band" id="games"><div class="wrap">
+<div class="head"><h2 class="st">Loaded and ready to play</h2><p>Every PS5 comes with our headline games already installed. Tell us what else you want when you book.</p></div>
+<div class="games" id="gamegrid"></div>
+<p class="more">Plus more PlayStation titles on request. Online modes such as Fortnite and online FC need Wi-Fi at your place.</p>
+</div></section>
+<section class="band kraft" id="how"><div class="wrap">
+<div class="head"><h2 class="st">From WhatsApp to game on</h2><p>You don't carry anything, plug anything in or figure anything out. That's our job.</p></div>
+<div class="steps" id="steps"></div>
+</div></section>
+<section class="band" id="included"><div class="wrap inc">
+<div>
+<h2 class="st">What comes in the crate</h2>
+<p style="margin-top:14px;max-width:32em;color:#40466b">Everything you need is in the box. If you're having friends over, add a controller when you book and it comes in the same delivery.</p>
+</div>
+<ul class="list" id="inclist"></ul>
+</div></section>
+<section class="band dark" id="plans"><div class="wrap">
+<div class="head"><h2 class="st">Pick your plan</h2><p>Same console and service on every plan. Rates depend on dates and your area, so message us for today's price.</p></div>
+<div class="plans" id="planlist" style="color:var(--ink)"></div>
+<div class="who" id="who"></div>
+</div></section>
+<section class="band" id="book" style="background:var(--blue);color:#fff"><div class="wrap book">
+<div>
+<h2 class="st">Book your PS5</h2>
+<p style="margin-top:14px;max-width:30em;color:#e6eaff">Fill this in and tap the button. It opens WhatsApp with your booking written out; just press send. We'll confirm the price, deposit and delivery slot.</p>
+<div class="contact">
+<div><b>WhatsApp / call</b><br>+91 90900 11077</div>
+<div><b>Instagram</b><br><a href="https://www.instagram.com/consolecrate.in/" rel="noopener">@consolecrate.in</a></div>
+<div><b>Before delivery</b><br>Keep a government photo ID ready and read our <a href="#terms">rental terms</a>.</div>
+</div>
+</div>
+<form id="bf" novalidate>
+<div class="row2">
+<label for="f-name">Your name<input id="f-name" autocomplete="name" placeholder="Full name"></label>
+<label for="f-phone">Phone<input id="f-phone" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+</div>
+<label for="f-area">Delivery area<input id="f-area" placeholder="Locality, landmark"></label>
+<div class="row2">
+<label for="f-plan">Plan<select id="f-plan"><option>Day pass</option><option selected>Weekend</option><option>Full week</option><option>Event / party</option></select></label>
+<label for="f-date">Start date<input id="f-date" type="date"></label>
+</div>
+<label for="f-games">Games you want<input id="f-games" value="GTA VI, EA Sports FC 26"></label>
+<label class="chk" for="f-extra"><input id="f-extra" type="checkbox"> Add an extra controller</label>
+<label for="f-note">Anything else<textarea id="f-note" placeholder="Timing, TV type, party size"></textarea></label>
+<label class="chk" for="f-agree"><input id="f-agree" type="checkbox"> I've read the rental terms and security deposit policy</label>
+<a class="btn hot" id="wa" href="https://wa.me/919090011077" rel="noopener">Send booking on WhatsApp</a>
+<p class="note" id="fmsg">Booking is confirmed only after we reply on WhatsApp.</p>
+</form>
+</div></section>
+<section class="band" id="faq"><div class="wrap" style="max-width:900px">
+<h2 class="st">Questions people ask</h2>
+<div id="faqs" style="margin-top:12px"></div>
+</div></section>
+</main>
+<main id="v-terms" class="view band"><div class="doc">
+<div class="tabs noprint"><a href="#terms" class="on">Terms & conditions</a><a href="#agreement">Rental agreement</a><a href="#home">Back to site</a></div>
+<h1 class="st">Rental terms & conditions</h1>
+<p class="note">Last updated 1 December 2026. These terms apply to every ConsoleCrate rental and form part of the rental agreement signed at delivery.</p>
+<div class="callout"><b>In short:</b> you pay a refundable security deposit, we record the console's condition with photos at handover and pickup, and you're responsible for loss or damage beyond normal use while the PS5 is with you.</div>
+<div id="termsbody"></div>
+</div></main>
+<main id="v-agreement" class="view band"><div class="doc">
+<div class="tabs noprint"><a href="#terms">Terms & conditions</a><a href="#agreement" class="on">Rental agreement</a><a href="#home">Back to site</a></div>
+<h1 class="st">Equipment rental agreement</h1>
+<p class="note">This is the agreement (MOU) both sides sign at delivery. We bring a printed copy; you can read it here first.</p>
+<p class="noprint" style="margin-top:14px"><button class="btn hot" id="copyag" type="button">Copy agreement text</button><span class="copied" id="cpd" role="status"></span></p>
+<div id="agree"></div>
+</div></main>
+<footer class="band"><div class="wrap">
+<div><div class="st">ConsoleCrate</div><p style="margin-top:8px">PS5 rentals with door-to-door delivery, installation and pickup.</p><p style="margin-top:12px">PlayStation and PS5 are trademarks of Sony Interactive Entertainment. Game titles belong to their publishers. ConsoleCrate is an independent rental service and is not affiliated with them.</p></div>
+<div><b style="color:#fff">Contact</b><p style="margin-top:8px">WhatsApp / call: +91 90900 11077<br><a href="https://www.instagram.com/consolecrate.in/" rel="noopener">Instagram @consolecrate.in</a></p></div>
+<div><b style="color:#fff">Policies</b><p style="margin-top:8px"><a href="#terms">Terms & conditions</a><br><a href="#agreement">Rental agreement</a><br><a href="#faq">FAQ</a></p></div>
+</div></footer>
+<script>
+{
+const games=[
+{n:"GTA VI",s:"Out now on PS5. Back to Vice City",t:"New · Rated 18+",c:"linear-gradient(135deg,#ff2e63,#7a1fff 70%,#1434ff)",big:1},
+{n:"EA Sports FC 26",s:"The football game everyone still calls FIFA",t:"Up to 4 players",c:"linear-gradient(135deg,#0f9d58,#065c34)"},
+{n:"F1 25",s:"2026 Season Edition with the new cars",t:"Racing",c:"linear-gradient(135deg,#e10600,#7a0300)"},
+{n:"GTA V",s:"Los Santos, story mode and GTA Online",t:"Rated 18+",c:"linear-gradient(135deg,#3a8f3a,#14421d)"},
+{n:"Fortnite",s:"Battle royale with your squad",t:"Needs Wi-Fi",c:"linear-gradient(135deg,#7b2ff7,#2a0f6b)"},
+{n:"Bully",s:"Rockstar's school-days classic",t:"Classic",c:"linear-gradient(135deg,#f08a00,#8a3b00)",w:1},
+{n:"+ More",s:"Ask for any PlayStation title",t:"On request",c:"linear-gradient(135deg,#0b0d1f,#2a2f5a)",w:1}
+];
+document.getElementById('gamegrid').innerHTML=games.map(g=>`<div class="game${g.big?' big':''}${g.w?' wide':''}" style="background:${g.c}"><span class="tag">${g.t}</span><div><div class="nm st">${g.n}</div><small>${g.s}</small></div></div>`).join('');
+const ic={
+chat:'<rect x="6" y="8" width="44" height="32" rx="8" fill="#1434ff"/><path d="M16 40 L14 50 L26 40Z" fill="#1434ff"/><circle cx="18" cy="24" r="3.5" fill="#fff"/><circle cx="28" cy="24" r="3.5" fill="#fff"/><circle cx="38" cy="24" r="3.5" fill="#fff"/>',
+van:'<rect x="4" y="16" width="32" height="24" rx="4" fill="#ff2e63"/><path d="M36 22 H46 L52 31 V40 H36Z" fill="#0b0d1f"/><circle cx="16" cy="44" r="6" fill="#0b0d1f"/><circle cx="44" cy="44" r="6" fill="#0b0d1f"/><circle cx="16" cy="44" r="2.5" fill="#e7c38d"/><circle cx="44" cy="44" r="2.5" fill="#e7c38d"/>',
+tv:'<rect x="4" y="8" width="48" height="32" rx="4" fill="#0b0d1f"/><rect x="9" y="13" width="38" height="22" rx="2" fill="#1434ff"/><path d="M24 20 L34 24 L24 28Z" fill="#fff"/><rect x="22" y="42" width="12" height="6" fill="#0b0d1f"/>',
+box:'<rect x="6" y="18" width="44" height="30" rx="4" fill="#e7c38d" stroke="#0b0d1f" stroke-width="3"/><path d="M6 28 H50" stroke="#0b0d1f" stroke-width="3"/><path d="M28 6 V18 M20 12 L28 4 L36 12" stroke="#ff2e63" stroke-width="4" fill="none" stroke-linecap="round"/>'
+};
+const steps=[
+{i:'chat',h:'Book on WhatsApp',p:'Pick your dates, plan and games. We confirm price, deposit and a delivery slot.'},
+{i:'van',h:'We deliver',p:'Our team brings the PS5 to your door. You show ID and pay the deposit at handover.'},
+{i:'tv',h:'We set it up',p:'We connect it to your TV, sign in the games and check every controller works.'},
+{i:'box',h:'We pick it up',p:'When your time is up we collect it, check it, and return your deposit.'}
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[s.i]}</svg><h3>${s.h}</h3><p>${s.p}</p></div>`).join('');
+const inc=[
+['PlayStation 5 console','Cleaned, updated and tested before every rental'],
+['2 DualSense controllers','Fully charged, with charging cable'],
+['HDMI and power cables','Plus a power strip if your TV corner needs one'],
+['Games pre-installed','GTA VI and your picks, signed in on our account'],
+['Installation at your place','We set it up on your TV and show you around'],
+['Extra controller on request','For parties and 4-player FC nights']
+];
+document.getElementById('inclist').innerHTML=inc.map(x=>`<li><span class="tick">✓</span><span><b>${x[0]}</b>${x[1]}</span></li>`).join('');
+const plans=[
+{n:'Day pass',d:'24 hours',l:['Delivery and pickup','Setup on your TV','2 controllers']},
+{n:'Weekend',d:'48 hours',l:['Great for a long weekend','Delivery and pickup','Setup and 2 controllers'],pop:1},
+{n:'Full week',d:'7 days',l:['Best for a GTA VI story run','Delivery and pickup','Setup and 2 controllers']}
+];
+document.getElementById('planlist').innerHTML=plans.map(p=>`<div class="plan${p.pop?' pop':''}" style="background:${p.pop?'var(--mist)':'#fff'}"><div class="nm st">${p.n}</div><b>${p.d}</b><ul>${p.l.map(i=>`<li>${i}</li>`).join('')}</ul><span class="rate">Rate on WhatsApp</span><a class="btn hot" href="#book" data-plan="${p.n}">Choose ${p.n.toLowerCase()}</a></div>`).join('');
+document.getElementById('who').innerHTML=[['Hostel nights','Split it with your floor'],['Birthday parties','Add controllers, go 4-player'],['Weekend at home','No need to buy a console'],['Events and fests','Ask us for a gaming zone']].map(w=>`<div><b>${w[0]}</b><br>${w[1]}</div>`).join('');
+const faqs=[
+['Do I need my own PlayStation account?','No. The console comes signed in with games ready. If you want to play online with your own account or buy something, sign in with your own account and sign out before pickup.'],
+['How much is the security deposit?','It depends on the plan and is told to you before booking. It is fully refundable once the console is returned in the same condition.'],
+['What do I need to keep ready?','A government photo ID of the person renting, a TV with an HDMI port, and a power socket near it. Wi-Fi is only needed for online games.'],
+['Can I extend my rental?','Yes, message us before your end time and we extend it if the console is free. Late returns without telling us are charged per extra day.'],
+['What if something breaks?','Tell us straight away. Normal wear is on us. Damage beyond normal use is covered as explained in our terms.'],
+['Can I take it to a friend\'s place?','Only to the address written in the agreement. If you want it moved, ask us and we\'ll shift it.']
+];
+document.getElementById('faqs').innerHTML=faqs.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+const T=[
+['1. Who can rent','The renter must be 18 or older and show an original government photo ID at delivery. We keep a photo of the ID and the renter\'s address only for this rental and the deposit refund. If a minor will be playing, a parent or guardian must sign as the renter. GTA VI, GTA V and some other games are rated for adults; the renter decides who plays them.'],
+['2. Booking and payment','A booking is confirmed only when we confirm it on WhatsApp. Rent is paid in full at or before delivery. Rates quoted on WhatsApp include delivery, installation and pickup within our service area unless we say otherwise.'],
+['3. Security deposit','A refundable security deposit is collected at handover, in addition to rent. The amount is told to you before booking. It is returned within 3 working days after pickup, once the console, controllers, cables and accessories are checked and found in the same condition. Any charges under sections 6 to 8 are deducted from the deposit first; if they are more than the deposit, the renter pays the difference.'],
+['4. Handover and condition check','At delivery we record the console\'s serial number and the condition of every item with photos or a short video, in front of the renter. Both sides sign the checklist in the rental agreement. The same check is done at pickup. Anything not recorded at handover is treated as having been in good condition.'],
+['5. Use of the equipment','The equipment stays at the delivery address written in the agreement. The renter must not: lend, sub-rent, sell or pledge it; open the console or controllers or remove any seal or sticker; install unofficial software or try to modify, jailbreak or reset the console; change our account password or settings; make purchases on our account; or take it outside or near water, heat or smoke. Keep it on a stable, ventilated surface, away from pets and small children.'],
+['6. Damage','Normal wear (light scratches, worn thumbsticks from regular play) is not charged. For any other damage, including drops, liquid spills, cracked shells, broken ports, stick drift caused by impact, or damage from power surges at the renter\'s place, the renter pays the actual repair cost at an authorised service centre or a qualified repair shop, with the bill shared. While the console is being repaired, rent may be charged for the days it cannot be rented out, up to 7 days.'],
+['7. Loss and theft','If the console, a controller or an accessory is lost, stolen or damaged beyond repair while with the renter, the renter pays its replacement cost at current market price for the same model. Theft must be reported to the police and to us within 24 hours, with a copy of the complaint.'],
+['8. Late return and missed pickup','The rental ends at the time written in the agreement. If we cannot collect the equipment at that time because of the renter, each extra day or part of a day is charged at the daily rate. If the equipment is not returned and the renter stops responding for 48 hours after the end time, it is treated as lost under section 7 and we may take legal action to recover it.'],
+['9. Accounts, games and data','Games are provided on our account. If the renter signs in with their own account, they must sign out and remove it before pickup; we are not responsible for any account, purchase or saved data left on the console. We restore the console to our settings after every rental, which deletes local saves.'],
+['10. Cancellations','Cancel more than 24 hours before delivery for a full refund of anything paid. Cancellations within 24 hours may be charged one day\'s rent. If we cannot deliver for any reason, we refund everything paid.'],
+['11. Faults that are not the renter\'s doing','If the console or a controller stops working through no fault of the renter, tell us right away. We will replace it or extend the rental for the lost time, or refund that time, and no charge is made.'],
+['12. Our responsibility','We deliver equipment that is clean, tested and working. We are not responsible for the renter\'s TV, wiring, internet connection or other property, except where damage is directly caused by our team during installation. Our total liability for any rental is limited to the rent paid for it.'],
+['13. Disputes','We will try to settle any disagreement fairly by talking first. These terms are governed by the laws of India, and courts in Bhubaneswar, Odisha have jurisdiction.']
+];
+document.getElementById('termsbody').innerHTML=T.map(t=>`<h2>${t[0]}</h2><p>${t[1]}</p>`).join('');
+const items=['PlayStation 5 console','DualSense controller 1','DualSense controller 2','Extra controller (if booked)','HDMI cable','Power cable','Controller charging cable','Power strip (if given)'];
+const ag=`<h2>1. Parties</h2>
+<p><b>Owner:</b> ConsoleCrate, contact +91 90900 11077.</p>
+<p><b>Renter:</b> Name ____________________ &nbsp; Phone ______________ <br>ID type and last 4 digits ______________ &nbsp; Address of use ________________________________</p>
+<h2>2. Rental period and charges</h2>
+<div class="scroll"><table><tr><th>Item</th><th>Details</th></tr>
+<tr><td>Plan</td><td>Day pass / Weekend / Full week / Event</td></tr>
+<tr><td>Start date and time</td><td></td></tr><tr><td>End date and time</td><td></td></tr>
+<tr><td>Rent (₹)</td><td></td></tr><tr><td>Security deposit (₹)</td><td></td></tr><tr><td>Payment mode</td><td>Cash / UPI</td></tr></table></div>
+<h2>3. Equipment and condition at handover</h2>
+<p>Console serial number: ____________________</p>
+<div class="scroll"><table><tr><th>Item</th><th>Qty</th><th>Condition at handover</th><th>Condition at return</th></tr>
+${items.map(i=>`<tr><td>${i}</td><td></td><td></td><td></td></tr>`).join('')}</table></div>
+<p>Photos or video of the equipment were taken at handover in front of the renter: Yes / No</p>
+<h2>4. What the renter agrees to</h2>
+<ol><li>The renter has read and accepts ConsoleCrate's Rental Terms & Conditions dated 1 December 2026, which form part of this agreement.</li>
+<li>The renter keeps the equipment only at the address above and does not lend, sub-rent, sell, open or modify it.</li>
+<li>The renter is responsible for the equipment from handover until it is collected by ConsoleCrate, and pays for damage beyond normal wear, loss or theft as set out in the terms.</li>
+<li>The security deposit is refunded within 3 working days of return after deducting any agreed charges.</li>
+<li>Late returns are charged at the daily rate for each extra day or part day.</li>
+<li>The renter signs out of any personal account before pickup.</li></ol>
+<h2>5. What ConsoleCrate agrees to</h2>
+<ol><li>Deliver, install and collect the equipment at the agreed times.</li>
+<li>Provide equipment that is clean, tested and working, and replace or credit any fault that is not the renter's doing.</li>
+<li>Return the deposit on time and share bills for any repair charged.</li></ol>
+<h2>6. Return</h2>
+<p>Date and time returned ______________ &nbsp; Deductions (₹) ______ &nbsp; Deposit refunded (₹) ______</p>
+<div class="sig"><div>For ConsoleCrate<br><span class="note">Name, signature, date</span></div><div>Renter<br><span class="note">Name, signature, date</span></div></div>`;
+document.getElementById('agree').innerHTML=ag;
+const cp=document.getElementById('copyag'),cpd=document.getElementById('cpd');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('agree').innerText);cpd.textContent='Copied';}catch(e){cpd.textContent='Copy blocked here. Select the text and copy it.';}});
+const views={home:'v-home',terms:'v-terms',agreement:'v-agreement'};
+const route=()=>{const h=(location.hash||'#home').slice(1);const v=views[h]||'v-home';for(const id of Object.values(views))document.getElementById(id).classList.toggle('on',id===v);if(views[h]&&h!=='home')window.scrollTo(0,0);else if(!views[h]){const el=document.getElementById(h);if(el)el.scrollIntoView();}};
+window.addEventListener('hashchange',route);route();
+const $=id=>document.getElementById(id);
+const wa=$('wa');
+const build=()=>{const lines=['Hi ConsoleCrate, I want to book a PS5.','Name: '+$('f-name').value,'Phone: '+$('f-phone').value,'Area: '+$('f-area').value,'Plan: '+$('f-plan').value,'Start date: '+($('f-date').value||'flexible'),'Games: '+$('f-games').value,'Extra controller: '+($('f-extra').checked?'Yes':'No')];if($('f-note').value)lines.push('Note: '+$('f-note').value);lines.push('Read the terms: '+($('f-agree').checked?'Yes':'Not yet'));wa.href='https://wa.me/919090011077?text='+encodeURIComponent(lines.join('\n'));};
+$('bf').addEventListener('input',build);$('bf').addEventListener('change',build);
+$('bf').addEventListener('submit',e=>e.preventDefault());
+wa.addEventListener('click',e=>{if(!$('f-name').value.trim()||!$('f-area').value.trim()){e.preventDefault();$('fmsg').textContent='Add your name and delivery area first.';$('fmsg').style.color='#b00030';}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-plan]');if(a){const p=a.dataset.plan;$('f-plan').value=p;build();}});
+try{const d=new Date();d.setDate(d.getDate()+1);$('f-date').min=new Date().toISOString().slice(0,10);}catch(e){}
+build();
+}
+</script>
+</body>
+</html>
