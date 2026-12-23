@@ -24,6 +24,14 @@ Dec totals so far: reach 118, views 163, profile visits 5, 11 followers.
 - Facts: from ₹899/day, week ₹3,499, delivery + setup + pickup included, 1 controller, games on request, Bhubaneswar.
 - Never: rate chart, monthly/15-day rates, extra controllers/party pack, years or version numbers (GTA VI / GTA V ok).
 
+## No repeated clips (owner rule, 23 Dec)
+- Every new reel uses clips that are NOT in r/used_clips.txt. After building reels, append every clip file you used to r/used_clips.txt and commit it.
+- So the nightly task downloads fresh clips EVERY night: about 3 new clips per reel (16 reels = ~40-50 new Pixabay clips). Use many different search terms
+  (gaming setup, friends playing video games, controller hands, neon room, popcorn snacks, night city traffic, sunset beach palm, couch living room tv,
+  party friends, college students, pizza delivery, scooter ride, celebrate win, arcade, retro synthwave, etc.). Name files CC_CLIP_<topic>_<pixabay id>.mp4.
+- Songs may repeat across days, but never use the same song in two reels posted on the same day.
+- Strategy and targets: see ConsoleCrate_GTM_Strategy.docx in the owner's Desktop\ConsoleCrate folder.
+
 ## Content supply
 - r/queue.md lists ready reels. When fewer than 16 unposted reels remain, the nightly content task downloads new royalty-free
   clips + music on the owner's laptop (built-in browser, Pixabay), builds 8–16 new reels with tools/make_reels.py,

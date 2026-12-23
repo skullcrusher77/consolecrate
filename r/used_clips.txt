@@ -1,0 +1,11 @@
+# Clips already used in reels. Never use these again in a new reel.
+CC_CLIP_controller_closeup.mp4
+CC_CLIP_controller_gaming.mp4
+CC_CLIP_gamepad_joystick.mp4
+CC_CLIP_gamepad_videogame.mp4
+CC_CLIP_gamer_arcade.mp4
+CC_CLIP_gaming_room.mp4
+CC_CLIP_joystick_controller.mp4
+CC_CLIP_miami_night_skyline.mp4
+CC_CLIP_miami_road.mp4
+CC_CLIP_miami_sunset.mp4
