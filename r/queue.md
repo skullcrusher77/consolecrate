@@ -1,7 +1,21 @@
 # ConsoleCrate reel queue
 
 Video URL pattern: https://skullcrusher77.github.io/consolecrate/r/reelNN.mp4
-Post the lowest-numbered reel that is NOT yet on @consolecrate.in (compare first caption lines with recent media).
+Post entries in the ORDER they appear in this file (top first) that are NOT yet on @consolecrate.in (compare first caption lines with recent media).
+
+## 50 · Group Chat (with music)
+9 PM group chat vs when the PS5 arrives 😂🎮
+Tag the friend who always says "bas ek game aur" 👇
+PS5 + GTA VI delivered & set up at your place. From ₹899/day.
+📲 DM "PS5" to book
+#PS5OnRent #GTAVI #Bhubaneswar #BBSR #ConsoleCrate
+
+## 51 · Red Flags (with music)
+PS5 edition: red flag or green flag? 🚩💚
+₹55,000 on a console that gathers dust? 🚩
+Renting it for the weekend from ₹899/day? 💚
+📲 DM "PS5" to book
+#GreenFlag #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
 
 ## 26 · Group Chat
 The group chat at 9 PM vs after the PS5 shows up 📱🎮
@@ -169,3 +183,4 @@ PS5 at home with the squad: perfect 🎮
 Delivered & set up. From ₹899/day.
 📲 DM "PS5"
 #FridayNight #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
