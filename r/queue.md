@@ -141,3 +141,17 @@ Rent vs buy: the numbers don't lie 📊
 Why spend ₹55,000 when a full week is ₹3,499?
 📲 DM "PS5" to book
 #RentVsBuy #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 46 · Vice City Tonight
+Bhubaneswar ➜ Vice City 🌴 No flight needed.
+Just a PS5 + GTA VI, delivered and set up on your TV tonight.
+From ₹899/day · Pickup included.
+📲 DM "PS5" to book
+#GTAVI #ViceCity #PS5OnRent #Bhubaneswar #ConsoleCrate
+
+## 47 · Weekend Mode
+Weekend mode: loading… 🎮
+Squad ready. Snacks ready. PS5 ready with GTA VI, FIFA, F1.
+We deliver, set up and pick up. From ₹899/day.
+📲 DM "PS5"
+#WeekendMode #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
