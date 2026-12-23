@@ -1,0 +1,30 @@
+# ConsoleCrate Instagram plan (owner: Aryeman, set 23 Dec 2026)
+
+## Volume
+8 reels a day, one per slot. Never two in the same slot. Never repost a reel already on the page.
+
+## Daily slots (IST) and what each slot posts
+| Slot | Time | Theme |
+|---|---|---|
+| 1 | 8:11 am | Hook / meme to start the day |
+| 2 | 10:11 am | Value: rent vs buy, price per hour |
+| 3 | 12:11 pm | GTA VI / Vice City vibe |
+| 4 | 2:11 pm | Relatable student life |
+| 5 | 4:11 pm | Interactive: this-or-that, would you rather, comment game |
+| 6 | 6:11 pm | How it works / what's included / delivery areas |
+| 7 | 8:11 pm | Weekend & night plans (prime time) |
+| 8 | 10:11 pm | Late-night gamer energy |
+Data (1–23 Dec): best-liked reels went up 8–11:30 am and 6:30–10:30 pm IST. Late-night (1–3 am) posts did worst.
+Dec totals so far: reach 118, views 163, profile visits 5, 11 followers.
+
+## Content rules
+- Every reel MUST have music (royalty-free, Pixabay licence; files in Desktop\ConsoleCrate\07_Music). Check mean volume > -40 dB before posting.
+- Only post a reel file that was pushed to the repo at least 2 hours earlier (website needs time to update).
+- On-screen text: no emoji. Captions: 4–5 lines, hook first line, end with DM "PS5", exactly 5 hashtags.
+- Facts: from ₹899/day, week ₹3,499, delivery + setup + pickup included, 1 controller, games on request, Bhubaneswar.
+- Never: rate chart, monthly/15-day rates, extra controllers/party pack, years or version numbers (GTA VI / GTA V ok).
+
+## Content supply
+- r/queue.md lists ready reels. When fewer than 16 unposted reels remain, the nightly content task downloads new royalty-free
+  clips + music on the owner's laptop (built-in browser, Pixabay), builds 8–16 new reels with tools/make_reels.py,
+  appends captions to r/queue.md and pushes.

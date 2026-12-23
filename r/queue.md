@@ -155,3 +155,17 @@ Squad ready. Snacks ready. PS5 ready with GTA VI, FIFA, F1.
 We deliver, set up and pick up. From ₹899/day.
 📲 DM "PS5"
 #WeekendMode #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 48 · New Mission
+New mission unlocked 🎮 Objective: play GTA VI tonight.
+No console? No problem. We deliver the PS5 and set it up on your TV.
+From ₹899/day · Bhubaneswar
+📲 DM "PS5" to accept
+#GTAVI #Mission #PS5OnRent #Bhubaneswar #ConsoleCrate
+
+## 49 · Friday Night Plans
+Friday night plans? 🤔 Café: too costly. Mall: too crowded.
+PS5 at home with the squad: perfect 🎮
+Delivered & set up. From ₹899/day.
+📲 DM "PS5"
+#FridayNight #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
