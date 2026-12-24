@@ -17,6 +17,13 @@
 Data (1–23 Dec): best-liked reels went up 8–11:30 am and 6:30–10:30 pm IST. Late-night (1–3 am) posts did worst.
 Dec totals so far: reach 118, views 163, profile visits 5, 11 followers.
 
+## Call budget (free mcp.ai plan: 30 Instagram calls per day, resets 8:30 am IST)
+- Posting run: exactly 2 calls (create container + publish). Track what is posted in r/posted.log (push it), NOT by listing media.
+- Only the 8:11 am run may spend 1 extra call (list last 15 media) to reconcile r/posted.log.
+- Replies: one run a day (9:41 pm), at most 8 calls.
+- Nightly content task: 0 Instagram calls (use r/posted.log to count the queue).
+- If any call returns tier_daily_limit_reached, stop immediately; do not retry.
+
 ## Content rules
 - Every reel MUST have music (royalty-free, Pixabay licence; files in Desktop\ConsoleCrate\07_Music). Check mean volume > -40 dB before posting.
 - Only post a reel file that was pushed to the repo at least 2 hours earlier (website needs time to update).
