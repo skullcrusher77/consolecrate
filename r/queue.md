@@ -184,3 +184,115 @@ Delivered & set up. From ₹899/day.
 📲 DM "PS5"
 #FridayNight #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
 
+
+## 54 · Holiday Mode
+Holidays are here and the plan is… scrolling again? 😴
+Plot twist: a PS5 with GTA VI, delivered and set up at your place.
+From ₹899/day · Delivery, setup & pickup included.
+📲 DM "PS5"
+#HolidayMode #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 55 · Rent vs Buy Maths
+₹55,000 for a PS5… or ₹899 a day? 🤔
+A full week is just ₹3,499. No EMI, no dust.
+Delivery, setup & pickup included.
+📲 DM "PS5" to book
+#RentVsBuy #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 56 · Vice City Calling
+Vice City is calling 🌴 Are you picking up?
+GTA VI on PS5, delivered and set up on your TV in Bhubaneswar.
+From ₹899/day · Pickup included.
+📲 DM "PS5"
+#GTAVI #ViceCity #PS5OnRent #Bhubaneswar #ConsoleCrate
+
+## 57 · Exam Over
+Last exam done ✅ Books closed. Controller on 🎮
+We turn your hostel room into a gaming lounge.
+We deliver, set up and pick up. From ₹899/day.
+📲 DM "PS5"
+#ExamsOver #PS5OnRent #StudentLife #Bhubaneswar #ConsoleCrate
+
+## 58 · Pick One
+Pick one, no skipping 👇
+GTA VI or FIFA? Solo or squad? Maggi or pizza?
+Whatever you pick, PS5 night is one DM away. From ₹899/day.
+📲 DM "PS5"
+#ThisOrThat #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 59 · How It Works
+Renting a PS5 takes 5 steps (you only do 2) 🎮
+DM us → we deliver → we set up on your TV → you play → we pick up.
+From ₹899/day · Games on request.
+📲 DM "PS5"
+#HowItWorks #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 60 · New Year's Eve
+New Year's Eve plan: pricey parties and long queues? 🙅
+Or the squad at home with snacks and a PS5 🎮
+Delivered & set up. From ₹899/day.
+📲 DM "PS5" to book
+#NewYearsEve #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 61 · 2 AM Rule
+2 AM. Everyone's asleep. "One more mission." 🌙
+Night owls, this one's for you.
+PS5 + GTA VI delivered & set up. From ₹899/day.
+📲 DM "PS5"
+#NightOwl #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 62 · Gift Idea
+A gift that actually gets used 🎁
+Not a sweater. Not a mug. A PS5 weekend, delivered and set up.
+A full week is ₹3,499 · From ₹899/day.
+📲 DM "PS5"
+#GiftIdea #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 63 · Price Per Hour
+₹899 a day = under ₹40 an hour of PS5 🤯
+Split it 4 ways and it's under ₹10 an hour each.
+Delivery, setup & pickup included.
+📲 DM "PS5" to book
+#SquadMaths #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 64 · Night Drive
+Sunset. Neon streets. Hit the gas 🌆
+GTA VI on PS5, delivered and set up at your place.
+From ₹899/day · Pickup included.
+📲 DM "PS5"
+#GTAVI #NightDrive #PS5OnRent #Bhubaneswar #ConsoleCrate
+
+## 65 · Hostel Life
+Hostel life: Wi-Fi gone, mess food meh 😩
+PS5 night fixes everything. Squad mode on 🎮
+Delivered & set up. From ₹899/day.
+📲 DM "PS5"
+#HostelLife #PS5OnRent #StudentLife #Bhubaneswar #ConsoleCrate
+
+## 66 · Comment Game
+Comment game 👇 What's your GTA character name?
+Tag your squad. Best name wins bragging rights.
+Then play it for real: PS5 at your door from ₹899/day.
+📲 DM "PS5"
+#CommentGame #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 67 · What You Get
+What you get with ConsoleCrate 📦
+PS5 + 1 controller · Games on request · Delivery, setup & pickup included.
+From ₹899/day · Week ₹3,499.
+📲 DM "PS5"
+#WhatsIncluded #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 68 · Saturday Squad
+Saturday: no alarms ⏰❌
+Squad called. Snacks loaded. PS5 delivered 🎮
+We set it up and pick it up. From ₹899/day.
+📲 DM "PS5" to book
+#SaturdayNight #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 69 · Insomnia Club
+Can't sleep? Same 🌙
+3 AM heist in GTA VI, who's online?
+PS5 delivered & set up. From ₹899/day.
+📲 DM "PS5"
+#LateNightGaming #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate

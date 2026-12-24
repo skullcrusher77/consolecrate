@@ -9,3 +9,24 @@ CC_CLIP_joystick_controller.mp4
 CC_CLIP_miami_night_skyline.mp4
 CC_CLIP_miami_road.mp4
 CC_CLIP_miami_sunset.mp4
+# Reels 54-69 (25 Dec): no stock clips; original generated motion backgrounds (tools/genbg.py), reused across that batch only
+CC_GEN_aurora_sunset.mp4
+CC_GEN_aurora_violet.mp4
+CC_GEN_bars_lime.mp4
+CC_GEN_bars_neon.mp4
+CC_GEN_bokeh_gold.mp4
+CC_GEN_bokeh_night.mp4
+CC_GEN_city_dusk.mp4
+CC_GEN_city_purple.mp4
+CC_GEN_pad_blue.mp4
+CC_GEN_pad_pink.mp4
+CC_GEN_rain_amber.mp4
+CC_GEN_rain_city.mp4
+CC_GEN_stripes_pink.mp4
+CC_GEN_stripes_yellow.mp4
+CC_GEN_synthwave_pink.mp4
+CC_GEN_synthwave_teal.mp4
+CC_GEN_tunnel_fire.mp4
+CC_GEN_tunnel_neon.mp4
+CC_GEN_warp_blue.mp4
+CC_GEN_warp_pink.mp4
