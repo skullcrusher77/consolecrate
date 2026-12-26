@@ -1,3 +1,10 @@
+## STRATEGY CHANGE (26 Dec 2026)
+- Goal: paid bookings, not views. Target 15 bookings in 4 weeks.
+- Instagram: 2 reels/day at 10:41 and 19:41 IST. Real footage (r/real/) goes first.
+- Every caption carries: First booking ₹200 off with FIRST200. Refer a friend: their next booking ₹200 off.
+- Main channels: WhatsApp/Telegram groups, OLX, Google Business Profile, posters. Kit: ConsoleCrate outreach kit (Claude doc).
+- New reels are made weekly (Mondays), not nightly.
+
 # ConsoleCrate Instagram plan (owner: Aryeman, set 23 Dec 2026)
 
 ## Volume

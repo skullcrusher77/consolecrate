@@ -122,9 +122,11 @@ th{background:var(--mist)}
 @media (max-width:760px){.hero .wrap,.inc,.book{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;max-width:520px;margin:0 auto;width:100%}.hero .txt{order:0}footer .wrap{grid-template-columns:minmax(0,1fr)}.links{margin-left:0;width:100%}}
 @media (max-width:520px){.games{grid-template-columns:minmax(0,1fr)}.game.big{grid-column:auto;grid-row:auto;min-height:260px}.game.wide{grid-column:auto}.steps,.who,.row2,.sig{grid-template-columns:minmax(0,1fr)}.links a{padding:8px 9px;font-size:14px}}
 @media print{nav,footer,.tabs,.noprint{display:none}}
+.offer{background:var(--hot);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:9px 16px;line-height:1.4}.offer a{color:#fff;text-decoration:underline}.offer b{letter-spacing:.04em}
 </style>
 </head>
 <body>
+<div class="offer">🎁 First booking ₹200 off: say <b>FIRST200</b> on <a href="https://wa.me/919090011077?text=Hi%20ConsoleCrate%2C%20I%20want%20to%20book%20a%20PS5%20with%20FIRST200" rel="noopener">WhatsApp</a>. Refer a friend, get ₹200 off your next one.</div>
 <nav><div class="wrap">
 <a class="logo st" href="#home" aria-label="ConsoleCrate home">
 <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="2" y="6" width="32" height="26" rx="4" fill="#e7c38d"/><path d="M2 14h32M12 6v26M24 6v26" stroke="#c99a5b" stroke-width="2.5"/><circle cx="18" cy="21" r="5" fill="#1434ff"/></svg>
@@ -137,12 +139,12 @@ Console<b>Crate</b></a>
 <section class="hero band" id="top"><div class="wrap">
 <div class="txt">
 <h1 class="st">GTA VI is out.<span>Your PS5 is on its way.</span></h1>
-<p class="lede">Rent a PlayStation 5 anywhere in Bhubaneswar for a day, a weekend or a week. We bring it to your door, set it up on your TV, hand you the controllers and collect it when you're done.</p>
+<p class="lede">Rent a PlayStation 5 anywhere in Bhubaneswar for a day, a weekend or a week. We bring it to your door, set it up on your TV, hand you the controller and collect it when you're done.</p>
 <div class="cta">
 <a class="btn hot" href="#book">Book your PS5</a>
 <a class="btn ghost" href="https://wa.me/919090011077?text=Hi%20ConsoleCrate%2C%20I%20want%20to%20rent%20a%20PS5" rel="noopener">WhatsApp us</a>
 </div>
-<ul class="facts"><li>📍 Available in Bhubaneswar</li><li>Door-to-door delivery</li><li>Free installation</li><li>2 controllers included</li><li>Extra controller on request</li></ul>
+<ul class="facts"><li>📍 Available in Bhubaneswar</li><li>Door-to-door delivery</li><li>Free installation</li><li>1 controller included</li><li>Games on request</li></ul>
 </div>
 <div class="pic">
 <svg class="crate" viewBox="0 0 560 470" role="img" aria-label="An open wooden crate with a PS5 console and two controllers inside, with a door-to-door delivery tag">
@@ -206,7 +208,7 @@ Console<b>Crate</b></a>
 <section class="band" id="included"><div class="wrap inc">
 <div>
 <h2 class="st">What comes in the crate</h2>
-<p style="margin-top:14px;max-width:32em;color:#40466b">Everything you need is in the box. If you're having friends over, add a controller when you book and it comes in the same delivery.</p>
+<p style="margin-top:14px;max-width:32em;color:#40466b">Everything you need is in the box, with your games pre-installed. First booking? Say FIRST200 and get ₹200 off.</p>
 </div>
 <ul class="list" id="inclist"></ul>
 </div></section>
@@ -236,11 +238,11 @@ Console<b>Crate</b></a>
 <label for="f-date">Start date<input id="f-date" type="date"></label>
 </div>
 <label for="f-games">Games you want<input id="f-games" value="GTA VI, FIFA"></label>
-<label class="chk" for="f-extra"><input id="f-extra" type="checkbox"> Add an extra controller</label>
+<label for="f-code">Offer code<input id="f-code" value="FIRST200" placeholder="FIRST200 or your friend's name"></label>
 <label for="f-note">Anything else<textarea id="f-note" placeholder="Timing, TV type, party size"></textarea></label>
 <label class="chk" for="f-agree"><input id="f-agree" type="checkbox"> I've read the rental terms and security deposit policy</label>
 <a class="btn hot" id="wa" href="https://wa.me/919090011077" rel="noopener">Send booking on WhatsApp</a>
-<p class="note" id="fmsg">Booking is confirmed only after we reply on WhatsApp.</p>
+<p class="note" id="fmsg">Booking is confirmed only after we reply on WhatsApp. Referred by a friend? Put their name in the offer code box: when you book, their next booking is ₹200 off.</p>
 </form>
 </div></section>
 <section class="band" id="faq"><div class="wrap" style="max-width:900px">
@@ -294,20 +296,20 @@ const steps=[
 document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[s.i]}</svg><h3>${s.h}</h3><p>${s.p}</p></div>`).join('');
 const inc=[
 ['PlayStation 5 console','Cleaned, updated and tested before every rental'],
-['2 DualSense controllers','Fully charged, with charging cable'],
+['DualSense controller','Fully charged, with charging cable'],
 ['HDMI and power cables','Plus a power strip if your TV corner needs one'],
 ['Games pre-installed','GTA VI and your picks, signed in on our account'],
 ['Installation at your place','We set it up on your TV and show you around'],
-['Extra controller on request','For parties and 4-player FIFA nights']
+['₹200 off your first booking','Say FIRST200 when you book']
 ];
 document.getElementById('inclist').innerHTML=inc.map(x=>`<li><span class="tick">✓</span><span><b>${x[0]}</b>${x[1]}</span></li>`).join('');
 const plans=[
-{n:'Day pass',d:'24 hours',l:['Delivery and pickup','Setup on your TV','2 controllers']},
-{n:'Weekend',d:'48 hours',l:['Great for a long weekend','Delivery and pickup','Setup and 2 controllers'],pop:1},
-{n:'Full week',d:'7 days',l:['Best for a GTA VI story run','Delivery and pickup','Setup and 2 controllers']}
+{n:'Day pass',d:'24 hours',l:['Delivery and pickup','Setup on your TV','1 controller']},
+{n:'Weekend',d:'48 hours',l:['Great for a long weekend','Delivery and pickup','Setup and 1 controller'],pop:1},
+{n:'Full week',d:'7 days',l:['Best for a GTA VI story run','Delivery and pickup','Setup and 1 controller']}
 ];
 document.getElementById('planlist').innerHTML=plans.map(p=>`<div class="plan${p.pop?' pop':''}" style="background:${p.pop?'var(--mist)':'#fff'}"><div class="nm st">${p.n}</div><b>${p.d}</b><ul>${p.l.map(i=>`<li>${i}</li>`).join('')}</ul><span class="rate">Rate on WhatsApp</span><a class="btn hot" href="#book" data-plan="${p.n}">Choose ${p.n.toLowerCase()}</a></div>`).join('');
-document.getElementById('who').innerHTML=[['Hostel nights','Split it with your floor'],['Birthday parties','Add controllers, go 4-player'],['Weekend at home','No need to buy a console'],['Events and fests','Ask us for a gaming zone']].map(w=>`<div><b>${w[0]}</b><br>${w[1]}</div>`).join('');
+document.getElementById('who').innerHTML=[['Hostel nights','Split it with your floor'],['Birthday parties','A gaming night at home'],['Weekend at home','No need to buy a console'],['Events and fests','Ask us for a gaming zone']].map(w=>`<div><b>${w[0]}</b><br>${w[1]}</div>`).join('');
 const faqs=[
 ['Do I need my own PlayStation account?','No. The console comes signed in with games ready. If you want to play online with your own account or buy something, sign in with your own account and sign out before pickup.'],
 ['How much is the security deposit?','It depends on the plan and is told to you before booking. It is fully refundable once the console is returned in the same condition.'],
@@ -333,7 +335,7 @@ const T=[
 ['13. Disputes','We will try to settle any disagreement fairly by talking first. These terms are governed by the laws of India, and courts in Bhubaneswar, Odisha have jurisdiction.']
 ];
 document.getElementById('termsbody').innerHTML=T.map(t=>`<h2>${t[0]}</h2><p>${t[1]}</p>`).join('');
-const items=['PlayStation 5 console','DualSense controller 1','DualSense controller 2','Extra controller (if booked)','HDMI cable','Power cable','Controller charging cable','Power strip (if given)'];
+const items=['PlayStation 5 console','DualSense controller','HDMI cable','Power cable','Controller charging cable','Power strip (if given)'];
 const ag=`<h2>1. Parties</h2>
 <p><b>Owner:</b> ConsoleCrate, contact +91 90900 11077.</p>
 <p><b>Renter:</b> Name ____________________ &nbsp; Phone ______________ <br>ID type and last 4 digits ______________ &nbsp; Address of use ________________________________</p>
@@ -369,7 +371,7 @@ const route=()=>{const h=(location.hash||'#home').slice(1);const v=views[h]||'v-
 window.addEventListener('hashchange',route);route();
 const $=id=>document.getElementById(id);
 const wa=$('wa');
-const build=()=>{const lines=['Hi ConsoleCrate, I want to book a PS5.','Name: '+$('f-name').value,'Phone: '+$('f-phone').value,'Area: '+$('f-area').value,'Plan: '+$('f-plan').value,'Start date: '+($('f-date').value||'flexible'),'Games: '+$('f-games').value,'Extra controller: '+($('f-extra').checked?'Yes':'No')];if($('f-note').value)lines.push('Note: '+$('f-note').value);lines.push('Read the terms: '+($('f-agree').checked?'Yes':'Not yet'));wa.href='https://wa.me/919090011077?text='+encodeURIComponent(lines.join('\n'));};
+const build=()=>{const lines=['Hi ConsoleCrate, I want to book a PS5.','Name: '+$('f-name').value,'Phone: '+$('f-phone').value,'Area: '+$('f-area').value,'Plan: '+$('f-plan').value,'Start date: '+($('f-date').value||'flexible'),'Games: '+$('f-games').value,'Offer code: '+($('f-code').value||'none')];if($('f-note').value)lines.push('Note: '+$('f-note').value);lines.push('Read the terms: '+($('f-agree').checked?'Yes':'Not yet'));wa.href='https://wa.me/919090011077?text='+encodeURIComponent(lines.join('\n'));};
 $('bf').addEventListener('input',build);$('bf').addEventListener('change',build);
 $('bf').addEventListener('submit',e=>e.preventDefault());
 wa.addEventListener('click',e=>{if(!$('f-name').value.trim()||!$('f-area').value.trim()){e.preventDefault();$('fmsg').textContent='Add your name and delivery area first.';$('fmsg').style.color='#b00030';}});
