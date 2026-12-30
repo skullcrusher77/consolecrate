@@ -296,3 +296,10 @@ Can't sleep? Same 🌙
 PS5 delivered & set up. From ₹899/day.
 📲 DM "PS5"
 #LateNightGaming #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 70 · Your Couch, Gaming Zone
+Your couch just became a gaming zone 🎮
+PS5 + GTA VI delivered, set up on your TV and picked up later.
+From ₹899/day anywhere in Bhubaneswar.
+📲 DM "PS5" to book
+#PS5OnRent #GTAVI #Bhubaneswar #GamingNight #ConsoleCrate
