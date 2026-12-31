@@ -303,3 +303,24 @@ PS5 + GTA VI delivered, set up on your TV and picked up later.
 From ₹899/day anywhere in Bhubaneswar.
 📲 DM "PS5" to book
 #PS5OnRent #GTAVI #Bhubaneswar #GamingNight #ConsoleCrate
+
+## 71 · New Year, New Game
+New year, same boring scrolling? Not in 2027 🎆
+PS5 + GTA VI delivered and set up at your place.
+From ₹899/day · Pickup included.
+📲 DM "PS5" to book
+#NewYear #PS5OnRent #GTAVI #Bhubaneswar #ConsoleCrate
+
+## 72 · Traffic? No Problem
+Traffic, narrow lanes, rush hour… we still deliver 🛵
+PS5 to your door anywhere in Bhubaneswar, set up on your TV.
+From ₹899/day · Pickup included.
+📲 DM "PS5" to book
+#PS5OnRent #Bhubaneswar #BBSR #GTAVI #ConsoleCrate
+
+## 73 · Switch to Game Night
+Bored of the same shows? Keep the snacks, switch to game night 🍿🎮
+GTA VI, FIFA, F1 and more, delivered and set up.
+From ₹899/day.
+📲 DM "PS5" to book
+#GameNight #PS5OnRent #Bhubaneswar #GTAVI #ConsoleCrate
